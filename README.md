@@ -1,2 +1,2 @@
-# System_Font_Replacement_Project
+# System Font Replacement Project
 Some of my replacement for system fonts.
